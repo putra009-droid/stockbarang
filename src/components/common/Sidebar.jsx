@@ -23,7 +23,7 @@ const Sidebar = () => {
         </div>
         {sidebarOpen && (
           <div>
-            <h1 className="text-xl font-bold">StockFlow</h1>
+            <h1 className="text-xl font-bold">Stock Barang</h1>
             <p className="text-gray-400 text-sm">v1.0</p>
           </div>
         )}
